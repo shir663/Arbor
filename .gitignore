@@ -1,0 +1,10 @@
+.env*
+!.env.example
+.dev.vars
+node_modules/
+dist/
+.wrangler/
+*.log
+*.local
+.sites-runtime/
+.DS_Store
